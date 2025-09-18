@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Dribbble Style</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"rel="stylesheet"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+CU:wght@100..400&display=swap" rel="stylesheet">
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playwrite+CU:wght@100..400&display=swap');
+      .navbar-brand {
+        font-family: "Playwrite CU", cursive;
+      }
+      .search-box {
+        background-color: #f7f7f9;
+        border-radius: 50px;
+        padding-left: 15px;
+      }
+      .search-btn {
+        background-color: #ea4c89;
+        border: none;
+        color: white;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+      }
+      .login-btn {
+        background-color: #0d0d1f;
+        color: white;
+        border-radius: 50px;
+        padding: 5px 20px;
+      }
+
+      .profile-divider {
+      position: relative;
+      text-align: center;
+      margin: 2rem 0;
+    }
+
+    .profile-divider hr {
+      border-top: 2px solid #6c757d;
+      margin: 0;
+    }
+
+    .profile-divider img {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      border: 4px solid #fff;
+      width: 90px;
+      height: 90px;
+      object-fit: cover;
+      border-radius: 50%;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+      background: #fff;
+    }
+
+
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm p-5">
+      <div class="container-fluid">
+        <!-- Logo -->
+        <a class="navbar-brand fw-bold" href="#">Dribbble</a>
+
+        <!-- Search Box -->
+        <form
+          class="d-flex mx-auto align-items-center"
+          style="max-width: 400px"
+        >
+          <input
+            class="form-control search-box me-2 border-0"
+            type="search"
+            placeholder="What are you looking for?"
+            aria-label="Search"
+          />
+          <button
+            class="search-btn d-flex justify-content-center align-items-center"
+            type="submit"
+          >
+            <i class="bi bi-search"></i>
+          </button>
+        </form>
+
+        <!-- Menu -->
+        <div class="d-flex align-items-center">
+          <ul class="navbar-nav me-3">
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="shotsDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Shots
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="shotsDropdown">
+                <li><a class="dropdown-item" href="#">Popular</a></li>
+                <li><a class="dropdown-item" href="#">Recent</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="exploreDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Explore
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
+                <li><a class="dropdown-item" href="#">Design</a></li>
+                <li><a class="dropdown-item" href="#">Inspiration</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Hire a Designer</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">Find Jobs</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Sign up</a></li>
+          </ul>
+          <a href="#" class="btn login-btn">Log in</a>
+        </div>
+      </div>
+    </nav>
+
+  <div class="container p-5">
+    <div class="row align-items-center">
+      
+      <!-- Titre -->
+      <div class="col-md-6">
+        <h4 class="fw-bold">CaseCraft Landing Kit</h4>
+        
+        <!-- Auteur -->
+        <div class="d-flex align-items-center mt-3">
+          <img src="image projet/bb dija.jpg" class="rounded-circle me-2 " alt="author" style="width: 60px; height: 60px;">
+          <div>
+            <span class="fw-semibold">NDEYE KHADY</span> 
+            <span class="text-success ms-2">Available for work</span> 
+            <a href="#" class="text-muted ms-2">Follow</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Boutons -->
+      <div class="col-md-6 d-flex justify-content-md-end justify-content-start mt-3 mt-md-0">
+        <button class="btn btn-outline-secondary me-2">
+          <i class="bi bi-heart"></i>
+        </button>
+        <button class="btn btn-outline-secondary me-2">
+          <i class="bi bi-bookmark"></i>
+        </button>
+        <button class="btn btn-dark">Get in touch</button>
+      </div>
+      
+    </div>
+  </div>
+
+  
+    <div
+      id="carouselExampleControls"
+      class="carousel slide"
+      data-bs-ride="carousel"
+    >
+      <div class="container">
+        <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img
+            src="image projet/33.jpg"
+            class="d-block w-100"
+            alt="... "
+            class="d-block w-100"
+            style="height: 600px"
+          />
+        </div>
+        <div class="carousel-item">
+          <img
+            src="image projet/34.jpg"
+            class="d-block w-100"
+            alt="..."
+            class="d-block w-100"
+            style="height: 600px"
+          />
+        </div>
+        <div class="carousel-item">
+          <img
+            src="image projet/34.jpg"
+            class="d-block w-100"
+            alt="..."
+            class="d-block w-100"
+            style="height: 600px"
+          />
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleControls"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleControls"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+      </div>
+    </div><br><br><br><br>
+
+    
+
+
+  <div class="container-fluid d-flex justify-content-center p-5">
+    <div class=" p-4  " style="max-width: 1300px;">
+      <div class=" text-center">
+        <p class="fs-5">
+          Hi guys 👋, Here's a kit I've been working on for a personal project and I've decided 
+          to share the landing page with you guys. I added CaseCraft's app intro screens in 
+          the file too though.
+        </p><br><br>
+        <p class="fs-5">
+          Let me know your feedback guys. Thank you and have a great week 😇!
+        </p>
+      </div>
+    </div>
+  </div>
+
+
+    
+
+  <div class="container py-5">
+
+    <!-- Section fichier -->
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center bg-secondary shadow-sm rounded-3 p-4 mb-3">
+      <div class="mb-3 mb-md-0 text-white">
+        <strong>Case Craft Landing.xd</strong> 
+        <span class="text-light opacity-75">10 MB</span>
+      </div>
+      <button class="btn btn-outline-light rounded-pill px-4">Download</button>
+    </div><br><br><br><br>
+
+    <!-- Ligne + photo au centre -->
+    <div class="profile-divider bg-light">
+      <hr>
+      <img src="image projet/bb dija.jpg" alt="author">
+    </div><br>
+
+    <!-- Section profil -->
+    <div class="text-center mt-5">
+      <h5 class="fw-bold">NDEYE KHADY <i class="bi bi-star-fill text-black"></i></h5>
+      <button class="btn btn-dark rounded-pill mt-3 px-4">Get in touch</button>
+    </div>
+
+  </div>
+
+
+
+  
+
+  <div class="container py-5 p-5">
+
+    <!-- Header -->
+    <div class="d-flex justify-content-between align-items-center mb-4 ">
+      <h5 class="fw-bold">
+        More by Ndéye Khady <i class="bi bi-star-fill text-light bg-dark "></i>
+      </h5>
+      <a href="#" class="text-decoration-none text-dark fw-semibold">View profile</a>
+    </div>
+
+    <!-- Images grid -->
+    <div class="row g-3 ">
+      <div class="col-6 col-md-3">
+        <img src="image projet/work1.PNG" class="img-fluid rounded-3 shadow-sm" alt="Work 1">
+      </div>
+      <div class="col-6 col-md-3">
+        <img src="image projet/work2.PNG" class="img-fluid rounded-3 shadow-sm" alt="Work 2">
+      </div>
+      <div class="col-6 col-md-3">
+        <img src="image projet/work3.PNG" class="img-fluid rounded-3 shadow-sm" alt="Work 3">
+      </div>
+      <div class="col-6 col-md-3">
+        <img src="image projet/work4.PNG" class="img-fluid rounded-3 shadow-sm" alt="Work 4">
+      </div>
+    </div>
+
+    
+
+</div>
+
+
+
+
+    <!-- Footer actions -->
+    <div class="text-center mt-4 p-5">
+      <button class="btn btn-outline-secondary btn-sm rounded-3 me-2">L</button>
+      <button class="btn btn-outline-secondary btn-sm rounded-3 me-2">F</button>
+      <a href="#" class="text-decoration-none fw-semibold text-black">Like</a>
+    </div>
+
+  </div>
+
+      
+
+
+  <style>
+    .slider {
+      overflow: hidden;
+      white-space: nowrap;
+      position: relative;
+    }
+    .slider-track {
+      display: inline-flex;
+      animation: scroll 30s linear infinite;
+    }
+    .slide {
+      text-align: center;
+      margin: 0 15px;
+    }
+    .slide img {
+      width: 250px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    .slide p {
+      margin-top: 10px;
+      font-weight: 500;
+      font-size: 16px;
+    }
+    @keyframes scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+  </style>
+
+
+<div class="container-fluid my-5">
+  <div class="slider">
+    <div class="slider-track">
+
+      <!-- 8 images avec texte -->
+      <div class="slide">
+        <img src="image projet/web.PNG" alt="Web Design">
+        <p>Web Design</p>
+      </div>
+      <div class="slide">
+        <img src="image projet/branding.PNG" alt="Branding">
+        <p>Branding</p>
+      </div>
+      <div class="slide">
+        <img src="image projet/product.PNG" alt="Product Design">
+        <p>Product Design</p>
+      </div>
+      <div class="slide">
+        <img src="image projet/typo.png" alt="Typography">
+        <p>Typography</p>
+      </div>
+      <div class="slide">
+       <img src="image projet/print.PNG" alt="Print">
+        <p>Print</p>
+      </div>
+      <div class="slide">
+        <img src="image projet/illustration.PNG" alt="Illustration">
+        <p>Illustration</p>
+      </div>
+      <div class="slide">
+        <img src="image projet/animation.PNG" alt="Animation">
+        <p>Animation</p>
+      </div>
+      <div class="slide">
+        <img src="image projet/mobile.PNG" alt="Mobile">
+        <p>Mobile</p>
+      </div>
+
+      <!-- On répète pour effet continu -->
+         <div class="slide">
+        <img src="image projet/web.PNG" alt="Web Design">
+        <p>Web Design</p>
+      </div>
+      <div class="slide">
+        <img src="image projet/branding.PNG" alt="Branding">
+        <p>Branding</p>
+      </div>
+      <div class="slide">
+        <img src="image projet/product.PNG" alt="Product Design">
+        <p>Product Design</p>
+      </div>
+      <div class="slide">
+        <img src="image projet/typo.png" alt="Typography">
+        <p>Typography</p>
+      </div>
+      <div class="slide">
+       <img src="image projet/print.PNG" alt="Print">
+        <p>Print</p>
+      </div>
+      <div class="slide">
+        <img src="image projet/illustration.PNG" alt="Illustration">
+        <p>Illustration</p>
+      </div>
+      <div class="slide">
+        <img src="image projet/animation.PNG" alt="Animation">
+        <p>Animation</p>
+      </div>
+      <div class="slide">
+        <img src="image projet/mobile.PNG" alt="Mobile">
+        <p>Mobile</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+  <footer class="container-fluid py-5 p-5 p-5">
+
+  <!-- Ligne principale -->
+  <div class="d-flex flex-column flex-md-row justify-content-between align-items-center mb-3 ">
+
+    <a class="navbar-brand fw-bold fs-4" href="#">Dribbble</a>
+
+    <!-- Liens du menu -->
+    <ul class="nav flex-wrap justify-content-center fs-5 ">
+      <li class="nav-item"><a href="#" class="nav-link px-3 fw-bold text-black">For designers</a></li>
+      <li class="nav-item"><a href="#" class="nav-link px-3 fw-bold text-black">Hire talent</a></li>
+      <li class="nav-item"><a href="#" class="nav-link px-3 fw-bold text-black">Inspiration</a></li>
+      <li class="nav-item"><a href="#" class="nav-link px-3 fw-bold text-black">Advertising</a></li>
+      <li class="nav-item"><a href="#" class="nav-link px-3 fw-bold text-black">Blog</a></li>
+      <li class="nav-item"><a href="#" class="nav-link px-3 fw-bold text-black">About</a></li>
+      <li class="nav-item"><a href="#" class="nav-link px-3 fw-bold text-black">Careers</a></li>
+      <li class="nav-item"><a href="#" class="nav-link px-3 fw-bold text-black">Support</a></li>
+    </ul>
+
+    <!-- Réseaux sociaux -->
+    <div class="d-flex fs-4 p-4">
+      <a href="#" class="nav-link px-2"><i class="bi bi-twitter"></i></a>
+      <a href="#" class="nav-link px-2"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="nav-link px-2"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="nav-link px-2"><i class="bi bi-pinterest"></i></a>
+    </div>
+  </div>
+
+  <!-- Ligne secondaire (sans border-top) -->
+  <div class="d-flex flex-column flex-md-row justify-content-between align-items-center mt-3">
+
+    
+  <div class="d-flex align-items-center fs-6 p-5">
+    <p class="mb-0 me-3 text-muted">© 2025 Dribbble</p>
+    <ul class="nav">
+      <li class="nav-item"><a href="#" class="nav-link px-2 text-muted">Terms</a></li>
+      <li class="nav-item"><a href="#" class="nav-link px-2 text-muted">Privacy</a></li>
+      <li class="nav-item"><a href="#" class="nav-link px-2 text-muted">Cookies</a></li>
+    </ul>
+  </div>
+
+
+    <ul class="nav fs-6">
+      <li class="nav-item"><a href="#" class="nav-link px-3 text-muted">Jobs</a></li>
+      <li class="nav-item"><a href="#" class="nav-link px-3 text-muted">Designers</a></li>
+      <li class="nav-item"><a href="#" class="nav-link px-3 text-muted">Freelancers</a></li>
+      <li class="nav-item"><a href="#" class="nav-link px-3 text-muted">Tags</a></li>
+      <li class="nav-item"><a href="#" class="nav-link px-3 text-muted">Places</a></li>
+      <li class="nav-item"><a href="#" class="nav-link px-3 text-muted">Resources</a></li>
+    </ul>
+  </div>
+
+</footer>
+
+
+
+
+
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </section>
+</html>
